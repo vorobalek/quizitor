@@ -17,14 +17,11 @@ public static class WebHostBuilderExtensions
                 .AddConsole());
             return
                 !string.IsNullOrWhiteSpace(dsn)
-                    ? builder.ConfigureLogging(logging =>
+                    ? builder.UseSentry(configuration =>
                     {
-                        logging.AddSentry(configuration =>
-                        {
-                            configuration.Dsn = dsn;
-                            configuration.MinimumEventLevel = logLevel;
-                            configuration.DisableDuplicateEventDetection();
-                        });
+                        configuration.Dsn = dsn;
+                        configuration.MinimumEventLevel = logLevel;
+                        configuration.DisableDuplicateEventDetection();
                     })
                     : builder
                         .ConfigureServices(services => services
