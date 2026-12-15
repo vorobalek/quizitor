@@ -251,7 +251,7 @@ internal sealed class TelegramBotClientWrapper(
                 cancellationToken);
     }
 
-    public Task<TelegramUser> GetMe(CancellationToken cancellationToken = default)
+    public Task<BotFullInfo> GetMe(CancellationToken cancellationToken = default)
     {
         return botClient
             .GetMe(cancellationToken);

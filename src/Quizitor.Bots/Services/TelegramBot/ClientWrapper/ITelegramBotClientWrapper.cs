@@ -97,7 +97,7 @@ internal interface ITelegramBotClientWrapper
     );
 
     /// <inheritdoc cref="Telegram.Bot.TelegramBotClientExtensions.GetMe" />
-    Task<TelegramUser> GetMe(CancellationToken cancellationToken = default);
+    Task<BotFullInfo> GetMe(CancellationToken cancellationToken = default);
 
     /// <inheritdoc cref="Telegram.Bot.TelegramBotClientExtensions.GetFile" />
     Task<TGFile> GetFile(string fileId, CancellationToken cancellationToken = default);
