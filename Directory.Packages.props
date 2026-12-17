@@ -11,7 +11,7 @@
         <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16"/>
         <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0"/>
         <PackageVersion Include="Moq" Version="4.21.0"/>
-        <PackageVersion Include="MSTest" Version="4.4.1"/>
+        <PackageVersion Include="MSTest" Version="4.5.3"/>
         <PackageVersion Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4"/>
         <PackageVersion Include="prometheus-net.AspNetCore" Version="8.2.1"/>
         <PackageVersion Include="Sentry.AspNetCore" Version="7.1.0"/>
